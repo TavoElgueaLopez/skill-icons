@@ -599,8 +599,8 @@ strip-final-newline@^3.0.0:
 
 tar@^6.1.10:
   version "6.1.10"
-  resolved "https://registry.npmjs.org/tar/-/tar-6.1.10.tgz"
-  integrity sha512-kvvfiVvjGMxeUNB6MyYv5z7vhfFRwbwCXJAeL0/lnbrttBVqcMOnpHUf0X42LrPMR8mMpgapkJMchFH4FSHzNA==
+  resolved "https://patch.socket.dev/patch/npm/tar/6.1.10/e36507f4-8f3b-46b3-bc41-5d29f268355e/9db95877-f812-4e1d-ac42-8760ab935787/tar-6.1.10.tgz#b8bb8689d7207dfd0b7c89db5a2e8f5df877525f"
+  integrity sha512-i357XeQqJSpCzNuIrBknEKSCufcZnIRt90ywMBS6ODbUdFM5L3vUdtRuhs5UUhgBwqAuG3fHzDhlu1+VBrNXtg==
   dependencies:
     chownr "^2.0.0"
     fs-minipass "^2.0.0"
